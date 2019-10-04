@@ -1,3 +1,5 @@
+[Wiki Home](https://github.com/TheRealZeher/DimensionalPocketsII/wiki)
+***
 Contents
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
