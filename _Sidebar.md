@@ -1,6 +1,6 @@
 Contents
 * Blocks
-  * Dimensional Pocket
+  * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * Dimensional Ore
   * Block of Dimensional Material
 * Items
