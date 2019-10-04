@@ -1,7 +1,7 @@
 # Dimensional Pocket
 
 
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/block_dimensional_pocket.png" alt="drawing" width="300"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/GHblock_dimensional_pocket.png" alt="drawing" width="200"/>
 
 ### The main block of Dimensional Pockets II
 
@@ -12,3 +12,7 @@ To exit: Shift-Right Click on any exposed wall inside the pocket.
 
 Crafting:                                         
 ![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/recipe_pocket_x_block.png)
+
+To Lock/Unlock the pocket, Shift-Right Click with a Dimensional Wrench.
+
+Shift-Left Click with an empty hand to access the new Allowed Players GUI, currently a WIP. This will be used to authorize players to use the pocket when locked.
