@@ -3,7 +3,7 @@
 
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/GHblock_dimensional_pocket.png" alt="drawing" width="200"/>
 
-### The main block of Dimensional Pockets II
+### The Main Event!
 
 This block is the heart of this mod. In most situations it is just a room for storage. Plenty of space, and definitely out of the way!
 
