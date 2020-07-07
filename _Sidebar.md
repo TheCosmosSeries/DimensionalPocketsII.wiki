@@ -1,9 +1,12 @@
 [Wiki Home](https://github.com/TheRealZeher/DimensionalPocketsII/wiki)
 ***
 Contents
+* Commands
+  * [Recover Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
+  * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
   * Block of Dimensional Material
 * Items
   * Dimensional Shard
