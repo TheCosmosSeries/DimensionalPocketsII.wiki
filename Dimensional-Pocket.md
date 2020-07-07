@@ -14,6 +14,6 @@ Crafting:
 ![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/recipe_pocket_x_core.png)
 
 
-To Lock/Unlock the pocket, Shift-Right Click with a Dimensional Wrench.
+To Lock/Unlock the pocket, Shift-Left Click with a Dimensional Key.
 
-Shift-Left Click with an empty hand to access the new Allowed Players GUI, currently a WIP. This will be used to authorize players to use the pocket when locked.
+Shift-Left Click with a Dimensional Wrench to access the new Allowed Players GUI, currently a WIP. This will be used to authorize players to use the pocket when locked.
