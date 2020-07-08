@@ -11,8 +11,12 @@ Contents
   * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
   * Block of Dimensional Material
   * Block of Dimensional Metal
+  * Pocket Connector
 * Items
   * Dimensional Shard
   * Dimensional Ingot
   * Dimensional Wrench
   * Dimensional Key
+* Gui's
+  * Pocket Gui
+  * Pocket Connector Gui
