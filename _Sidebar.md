@@ -12,3 +12,4 @@ Contents
   * Dimensional Shard
   * Dimensional Ingot
   * Dimensional Wrench
+  * Dimensional Key
