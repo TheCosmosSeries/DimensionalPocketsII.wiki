@@ -2,7 +2,7 @@
 ***
 Contents
 * Commands
-  * [Recover Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
+  * [Recover Pocket _/recoverpocket_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
