@@ -10,6 +10,7 @@ Contents
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
   * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
   * Block of Dimensional Material
+  * Block of Dimensional Metal
 * Items
   * Dimensional Shard
   * Dimensional Ingot
