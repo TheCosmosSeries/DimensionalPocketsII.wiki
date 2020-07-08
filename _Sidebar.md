@@ -3,6 +3,8 @@
 Contents
 * Commands
   * [Recover Pocket _/recoverpocket_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
+  * DimShift _/dimshift_
+  * DimHelp _/dimhelp_
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
