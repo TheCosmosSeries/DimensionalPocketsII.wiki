@@ -1,4 +1,4 @@
-# Welcome to the DimensionalPocketsII wiki!
+# Welcome to the DimensionalPocketsII wiki! **WIP**
 
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/DimensionalPockets2_Wiki%20%5BX10%5D.png" alt="drawing" width="1620"/>
 
