@@ -1,6 +1,6 @@
 # Welcome to the DimensionalPocketsII Wiki! **WIP**
 
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/DimensionalPockets2_Wiki%20%5BX10%5D.png" alt="drawing" width="1000"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/DimensionalPockets2_Wiki%20%5BX10%5D.png" alt="drawing" width="600"/>
 
 ## Wiki
 In this wiki you will find everything you need to get started with DimensionalPocketsII. All relevant information is available in the menu to the right of the screen.
