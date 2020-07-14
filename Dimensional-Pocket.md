@@ -14,19 +14,38 @@ Crafting:
 ![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/recipe_pocket_x_core.png)
 
 ## Usage
+### Side Configuration
 The Pocket Block has configurable sides. To change a side state, simply Right-Click with a Dimensional Wrench on the side you desire to change. Each side has 4 states:
 
 * Normal [No interfacing]
+
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_unlocked.png" alt="drawing" width="150"/>
 
 * Output [This will output RF, Fluids or Items]
+
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_output.png" alt="drawing" width="150"/>
 
 * Input [This will accept RF, Fluids or Items]
+
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_input.png" alt="drawing" width="150"/>
 
 * Disabled [This force disables any interfacing]
+
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_disabled.png" alt="drawing" width="150"/>
+
+### Lockability
+The Pocket can be locked to stop unwanted Players accessing the Pocket. You can add allowed players in the GUI (explained below).
+
+To lock or unlock a pocket, press the 'Lock' button inside the GUI.
+
+* Unlocked
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_unlocked.png" alt="drawing" width="150"/>
+
+* Locked
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_locked.png" alt="drawing" width="150"/>
+
 
 ## GUI
 <p align="center">
