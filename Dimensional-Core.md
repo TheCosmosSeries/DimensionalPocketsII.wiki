@@ -1,7 +1,7 @@
 # Dimensional Core
 
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/GHblock_core.png" alt="drawing" width="200"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/GH%Block%Core.png" alt="drawing" width="200"/>
 </p>
 
 <p align="center">
