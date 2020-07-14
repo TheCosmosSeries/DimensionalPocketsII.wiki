@@ -10,7 +10,7 @@ Contents
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
   * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
   * [Pocket Connector](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Connector)
-  * Pocket Energy Display
+  * [Pocket Energy Display](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Energy-Display)
   * Pocket Fluid Display
 * Items
   * Dimensional Wrench
