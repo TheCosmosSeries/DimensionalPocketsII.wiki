@@ -11,7 +11,7 @@ Contents
   * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
   * [Pocket Connector](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Connector)
   * [Pocket Energy Display](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Energy-Display)
-  * Pocket Fluid Display
+  * [Pocket Fluid Display](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Fluid-Display)
 * Items
   * Dimensional Wrench
   * Dimensional Key
