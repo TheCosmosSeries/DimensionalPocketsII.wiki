@@ -9,14 +9,10 @@ Contents
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
   * [Dimensional Core](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Core)
-  * Block of Dimensional Material
-  * Block of Dimensional Metal
   * Pocket Connector
   * Pocket Energy Display
   * Pocket Fluid Display
 * Items
-  * Dimensional Shard
-  * Dimensional Ingot
   * Dimensional Wrench
   * Dimensional Key
 * Gui's
