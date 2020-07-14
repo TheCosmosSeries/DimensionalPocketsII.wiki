@@ -5,6 +5,9 @@
 </p>
 
 ## Usage
+
+To create a Connector, simply shift-right click on any wall block, and it will automatically create a connector!
+
 This block is used to interface between the Pocket and its respective Block in the Overworld.
 * Blank [No Mode].
 * Energy [Transfers RF Energy].
