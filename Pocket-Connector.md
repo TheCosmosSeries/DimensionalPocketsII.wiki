@@ -6,9 +6,9 @@
 
 ## Usage
 
-To create a Connector, simply shift-right click on any wall block, and it will automatically create a connector!
+To create a Connector, simply shift-right click on any wall block with a Dimensional Wrench, and it will automatically create a Connector!
 
-This block is used to interface between the Pocket and its respective Block in the Overworld.
+This block is used to interface between the Pocket and its respective Block.
 * Blank [No Mode].
 * Energy [Transfers RF Energy].
 * Fluid [Transfers Fluids].
@@ -39,7 +39,7 @@ This button switches the Connectors states, eg output, input etc.
 ### Lock Button [Bottom-Left]
 This button locks or unlocks the Pocket.
 
-The other buttons are the layout of the Pocket Block in the Overworld. This allows you to change the input/output state of the Pocket block without having to leave the Pocket to do so. Allowing you to tinker with what you are interfacing between without leaving the Pocket
+The other buttons are the layout of the Pocket Block. This allows you to change the input/output state of the Pocket block without having to leave the Pocket to do so. Allowing you to tinker with what you are interfacing between without leaving the Pocket
 
 ### Surrounding
 These slots show you a real-time representation of what blocks are surrounding the Pocket Block in the Overworld. This allows you to see where pipes or other blocks are, again without having to leave the pocket.
