@@ -12,7 +12,7 @@ To access the GUI, simply right-click the block. Inside you can change the mode 
 * Fluid [Transfers Fluids].
 * Item [Transfers Items].
 
-Each of these also has 4 'states', which are changed by right-clicking with a Dimensional Wrench. States can only be changed when the Connector is in a state that is not 'No Connection'. These states are as follows:
+Each of these also has 4 'states', which are changed by right-clicking with a Dimensional Wrench. States can only be changed when the Connector is in a state that is not 'Blank'. These states are as follows:
 * No connection.
 * Output [Output from the Connector].
 * Input [Input to the Connector].
