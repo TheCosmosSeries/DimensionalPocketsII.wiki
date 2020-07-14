@@ -17,24 +17,16 @@ Crafting:
 The Pocket Block has configurable sides. To change a side state, simply Right-Click with a Dimensional Wrench on the side you desire to change. Each side has 4 states:
 
 * Normal [No interfacing]
-<p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_unlocked.png" alt="drawing" width="100"/>
-</p>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_unlocked.png" alt="drawing" width="150"/>
 
 * Output [This will output RF, Fluids or Items]
-<p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_output.png" alt="drawing" width="100"/>
-</p>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_output.png" alt="drawing" width="150"/>
 
 * Input [This will accept RF, Fluids or Items]
-<p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_input.png" alt="drawing" width="100"/>
-</p>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_input.png" alt="drawing" width="150"/>
 
 * Disabled [This force disables any interfacing]
-<p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_disabled.png" alt="drawing" width="100"/>
-</p>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_disabled.png" alt="drawing" width="150"/>
 
 ## GUI
 <p align="center">
