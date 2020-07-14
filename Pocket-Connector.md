@@ -36,3 +36,15 @@ This button switches the Connectors states, eg output, input etc.
 This button locks or unlocks the Pocket.
 
 The other buttons are the layout of the Pocket Block in the Overworld. This allows you to change the input/output state of the Pocket block without having to leave the Pocket to do so. Allowing you to tinker with what you are interfacing between without leaving the Pocket
+
+### Surrounding
+These slots show you a real-time representation of what blocks are surrounding the Pocket Block in the Overworld. This allows you to see where pipes or other blocks are, again without having to leave the pocket.
+
+### Allowed Players
+At the Top-Center of the GUI you will see a text-box. This is to add players who are allowed to enter and leave the Pocket when locked. The creator of the pocket (You) are always shown here, and you cannot remove yourself either!
+
+### Pocket Items
+These are internal storage slots of the Pocket, allowing you to store and access 42 Slots from anywhere your Pocket Block is located. The 8 slots at the bottom are used for interfacing between the Pocket and its Block.
+
+### Internals
+This is a display section, showing you how much RF is stored inside the Pocket, as well as what Fluid and how much is stored. The bucket slots are used to store or extract fluids using buckets.
