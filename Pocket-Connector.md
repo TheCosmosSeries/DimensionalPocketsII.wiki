@@ -1,7 +1,7 @@
 # Pocket Connector
 
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/GHBlock%20Connector.png" alt="drawing" width="200"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/block_connector.png" alt="drawing" width="200"/>
 </p>
 
 ## Usage
@@ -22,7 +22,7 @@ Each of these also has 4 'states', which are changed by right-clicking with a Di
 
 ## GUI
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/GH_GUI%20Connector_2.png" alt="drawing"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/gui_connector.png" alt="drawing"/>
 </p>
 
 To access the GUI, simply right-click the block. Inside you can change the mode the block is in:
