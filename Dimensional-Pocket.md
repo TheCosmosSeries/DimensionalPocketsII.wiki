@@ -5,7 +5,6 @@
 </p>
 
 ## The Main Event!
-
 This block is the heart of this mod. In most situations it is just a room for storage. Plenty of space, and definitely out of the way!
 
 To enter: Shift-Right Click on the block with an empty hand.                                                                        
@@ -13,6 +12,29 @@ To exit: Shift-Right Click on any exposed wall inside the pocket with an empty h
 
 Crafting:                                         
 ![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/recipe_pocket_x_core.png)
+
+## Usage
+The Pocket Block has configurable sides. To change a side state, simply Right-Click with a Dimensional Wrench on the side you desire to change. Each side has 4 states:
+
+<p align="center">
+* Normal [No interfacing]
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_unlocked.png" alt="drawing" width="200"/>
+</p>
+
+<p align="center">
+* Output [This will output RF, Fluids or Items]
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_output.png" alt="drawing" width="200"/>
+</p>
+
+<p align="center">
+* Input [This will accept RF, Fluids or Items]
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_input.png" alt="drawing" width="200"/>
+</p>
+
+<p align="center">
+* Disabled [This force disables any interfacing]
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/pocket_disabled.png" alt="drawing" width="200"/>
+</p>
 
 ## GUI
 <p align="center">
