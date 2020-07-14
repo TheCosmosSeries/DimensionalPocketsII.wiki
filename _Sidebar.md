@@ -12,3 +12,5 @@ Contents
   * [Pocket Connector](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Connector)
   * [Pocket Energy Display](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Energy-Display)
   * [Pocket Fluid Display](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Pocket-Fluid-Display)
+* Config Options
+ * [Configuration File](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Config)
