@@ -12,6 +12,8 @@ Contents
   * Block of Dimensional Material
   * Block of Dimensional Metal
   * Pocket Connector
+  * Pocket Energy Display
+  * Pocket Fluid Display
 * Items
   * Dimensional Shard
   * Dimensional Ingot
