@@ -28,7 +28,7 @@ The Connector has configurable sides. To change a side state, simply Right-Click
 <img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_disabled.png" alt="drawing" width="150"/>
 
 ### Interface selection
-This block is used to interface between the Pocket and its respective Block. You can configure what you are interfacing, RF, Fluids or Items from within the GUI.
+The Connector is used to interface between the Pocket and its respective Block. You can configure what you are interfacing, RF, Fluids or Items from within the GUI.
 
 * Blank [No interfacing]
 
