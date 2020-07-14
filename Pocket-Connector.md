@@ -8,17 +8,44 @@
 
 To create a Connector, simply shift-right click on any wall block with a Dimensional Wrench, and it will automatically create a Connector!
 
-This block is used to interface between the Pocket and its respective Block.
-* Blank [No Mode].
-* Energy [Transfers RF Energy].
-* Fluid [Transfers Fluids].
-* Item [Transfers Items].
+### Side Configuration
+The Connector has configurable sides. To change a side state, simply Right-Click with a Dimensional Wrench on the side you desire to change. Each side has 4 states:
 
-Each of these also has 4 'states', which are changed by right-clicking with a Dimensional Wrench. States can only be changed when the Connector is in a state that is not 'Blank'. These states are as follows:
-* No connection.
-* Output [Output from the Connector].
-* Input [Input to the Connector].
-* Disabled [Force Disables Connections].
+* Normal [No interfacing]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_blank.png" alt="drawing" width="150"/>
+
+* Output [This will output RF, Fluids or Items]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_output.png" alt="drawing" width="150"/>
+
+* Input [This will accept RF, Fluids or Items]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_input.png" alt="drawing" width="150"/>
+
+* Disabled [This force disables any interfacing]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_disabled.png" alt="drawing" width="150"/>
+
+### Interface selection
+This block is used to interface between the Pocket and its respective Block. You can configure what you are interfacing, RF, Fluids or Items from within the GUI.
+
+* Blank [No interfacing]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_blank.png" alt="drawing" width="150"/>
+
+* Energy [This will interface with RF]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_energy.png" alt="drawing" width="150"/>
+
+* Fluid [This will interface with Fluids]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_fluid.png" alt="drawing" width="150"/>
+
+* Item [This will interface with Items]
+
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/connector_item.png" alt="drawing" width="150"/>
+
 
 ## GUI
 <p align="center">
