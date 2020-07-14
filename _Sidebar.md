@@ -15,6 +15,3 @@ Contents
 * Items
   * Dimensional Wrench
   * Dimensional Key
-* Gui's
-  * Pocket Gui
-  * Pocket Connector Gui
