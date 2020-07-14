@@ -52,3 +52,6 @@ These are internal storage slots of the Pocket, allowing you to store and access
 
 ### Internals
 This is a display section, showing you how much RF is stored inside the Pocket, as well as what Fluid and how much is stored. The bucket slots are used to store or extract fluids using buckets.
+
+You can use the Bucket Button to clear the tank of Fluid. To do this you must shift-click the button. A warning message will show, as this action cannot be reversed.
+
