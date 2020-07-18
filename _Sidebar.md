@@ -4,6 +4,7 @@ Contents
 * Commands
   * [Recover Pocket _/recoverpocket_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
   * [Recover Pocket Admin _/recoverpocketadmin_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket-Admin)
+  * [Set Spawn _/setspawn_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Set-Spawn)
   * [DimShift _/dimshift_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/DimShift)
   * DimHelp _/dimhelp_
 * Blocks
