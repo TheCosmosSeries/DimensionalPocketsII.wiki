@@ -49,7 +49,7 @@ The Connector is used to interface between the Pocket and its respective Block. 
 
 ## GUI
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/gui_connector.png" alt="drawing"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/gui_connector_.png" alt="drawing"/>
 </p>
 
 To access the GUI, simply right-click the block. Inside you can change the mode the block is in:
