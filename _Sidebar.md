@@ -4,7 +4,7 @@ Contents
 * Commands
   * [Recover Pocket _/recoverpocket_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
   * [Recover Pocket Admin _/recoverpocketadmin_] (https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket-Admin)
-  * [DimShift _/dimshift_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/DimShift)
+  * [DimShift _/dimshift_] (https://github.com/TheRealZeher/DimensionalPocketsII/wiki/DimShift)
   * DimHelp _/dimhelp_
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
