@@ -3,7 +3,7 @@
 ## Usage
 To recover a Pocket, use the command: _/dim pocket recover -player- [ -chunkpos x- -chunkpos z- ]_
 
-<player> will be yourself, eg: @your-mc-username
+-player- will be yourself, eg: @your-mc-username
 
 To know which pocket to recover, you need to know the Chunk Position X and Z coordinates of the desired Pocket.
 
