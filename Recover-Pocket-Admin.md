@@ -1,12 +1,12 @@
-# Recovering a Pocket with a destroyed block
+# Recovering a Pocket with a destroyed block for Server Moderators
 
 ## Usage
-To recover a Pocket, use the command: _/recoverpocketadmin <number of the pocket to recover>_
+To recover a Pocket, use the command: _/dim pocket recover moderator -player- [ -chunkpos x- -chunkpos z- ]_
 
-To check how many pockets exist use this command: _/recoverpocketadmin length_
+-player- will be yourself, eg: @your-mc-username
 
-This will tell you how many pockets are registered, making recovery of the correct one easier.
+To know which pocket to recover, you need to know the Chunk Position X and Z coordinates of the desired Pocket.
 
-This command is to be used on servers, where a player has lost access to their pocket. This allows you to give them back the correct pocket.
+This command allows a server moderator to recover a Pocket for a player on the Server.
 
-**Note: You must have permission level 4 in order to use this command. This means that you must be opped on a server, or have cheats enabled in a single player world.**
+**Note: You must be in Creative Mode, with Cheats enabled to use this command.**
