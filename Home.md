@@ -1,4 +1,4 @@
-# Welcome to the DimensionalPocketsII Wiki!
+# Welcome to the DimensionalPocketsII Wiki! [WIP]
 
 <p align="center">
 <img src="https://github.com/TheCosmicNebula/DimensionalPocketsII/blob/master/git/DimensionalPockets2_Wiki%20%5BX10%5D_0.png" alt="drawing" width="600"/>
