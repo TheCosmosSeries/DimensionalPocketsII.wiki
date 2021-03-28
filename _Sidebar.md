@@ -2,11 +2,10 @@
 ***
 Contents
 * Commands
-  * [Recover Pocket _/recoverpocket_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
-  * [Recover Pocket Admin _/recoverpocketadmin_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket-Admin)
-  * [Set Spawn _/setspawn_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Set-Spawn)
-  * [DimShift _/dimshift_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/DimShift)
-  * DimHelp _/dimhelp_
+  * [Recover Pocket _/dim pocket recover_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket)
+  * [Recover Pocket Moderator_/dim pocket recover moderator_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Recover-Pocket-Admin)
+  * [Set Spawn _/dim setspawn_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Set-Spawn)
+  * [DimShift _/dim shift_](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/DimShift)
 * Blocks
   * [Dimensional Pocket](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Pocket)
   * [Dimensional Ore](https://github.com/TheRealZeher/DimensionalPocketsII/wiki/Dimensional-Ore)
