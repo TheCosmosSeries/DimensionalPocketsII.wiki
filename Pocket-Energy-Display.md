@@ -1,7 +1,7 @@
 # Pocket Energy Display
 
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/block_energy_display.png" alt="drawing" width="200"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.19.1-7.1.1.20/git/block_energy_display.png" alt="drawing" width="200"/>
 </p>
 
 ## Usage
