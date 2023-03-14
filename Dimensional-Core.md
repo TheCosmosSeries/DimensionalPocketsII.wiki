@@ -1,7 +1,7 @@
 # Dimensional Core
 
 <p align="center">
-<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-5.0.35/git/block_core.png" alt="drawing" width="200"/>
+<img src="https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.19.1-7.1.1.20/git/block_core.png" alt="drawing" width="200"/>
 </p>
 
 <p align="center">
@@ -9,4 +9,4 @@ The Dimensional Core is a crafting component used in the creation of a Dimension
 </p>
 
 Crafting:                                         
-![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.12.2-3.1.24/git/recipe_pocket_x_core.png)
+![](https://github.com/TheRealZeher/DimensionalPocketsII/blob/1.19.1-7.1.1.20/git/recipe_pocket_x_core.png)
